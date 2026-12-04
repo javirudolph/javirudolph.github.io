@@ -19,7 +19,7 @@ about:
 ---
 
 ::: {#intro}
-I'm a computational disease ecologist studying how individual heterogeneity and spatial structure generate rare but consequential events—from superspreading to pathogen emergence hotspots. I integrate mechanistic models, spatial analysis, and decision science to understand disease transmission, with focus on creative solutions to the data limitations common in emerging disease systems globally.
+I'm a computational disease ecologist studying how individual heterogeneity and spatial structure generate rare but consequential events: from superspreading to pathogen emergence hotspots. I integrate mechanistic models, spatial analysis, and decision science to understand disease transmission, with focus on creative solutions to the data limitations common in emerging disease systems globally.
 
 I'm from Latin America, and I discovered infectious disease ecology during my undergraduate studies in microbiology, where I fell in love with our ability to describe complex ecological systems through equations. I hold a PhD in Zoology from UF (advisors: Jose Miguel Ponciano and Bette Loiselle) and completed postdoctoral training at USGS Patuxent Wildlife Research Center and UF's Emerging Pathogens Institute.
 
@@ -35,6 +35,8 @@ Outside of work, I'm a mom of three kiddos and one fantastic dog. First-generati
 **Nov 2026** - 💻 Presented *Your Science, Online* at the UF Water Institute Fall 2026 Student Showcase, and launched an [academic website template](https://github.com/ARCS-UFLibraries/academic-website-template) for students. [Slides](https://javirudolph.github.io/Talks/2026-11-17_water_institute/)
 
 **Nov 2026** - 🎤 Invited talk at UW-Madison: *Making the most of messy data: disease modeling for One Health decisions*.
+
+**Jun 2026** - 🇨🇱 Invited talk at Universidad Austral de Chile: *Computational ecology and theory for wildlife disease management and surveillance: from anthrax to white nose syndrome*. Also started new collaborations with colleagues at UACh and Universidad Andrés Bello.[UFIC news](https://internationalcenter.ufl.edu/news/2026/09/global-fellow-builds-computational-research-/)
 
 **Jan 2026** - 🌎 Joined UF's International Center's strategic delegation to strengthen Latin American Research Partnerships - Article links. [1](https://communications.uflib.ufl.edu/2026/03/25/ufs-computational-literacy-librarian-joins-strategic-delegation-to-strengthen-latin-american-research-partnerships/) [2](https://grad.ufl.edu/articles/2026/news-2023052401/global.html) [3](https://internationalcenter.ufl.edu/news/2026/02/uf-advances-strategic-international-partnerships/) [storymap](https://storymaps.arcgis.com/stories/77977ad833074f7a8ef33bb3e0a19b48/)
 
